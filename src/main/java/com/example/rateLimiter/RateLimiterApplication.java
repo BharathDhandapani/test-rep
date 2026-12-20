@@ -7,6 +7,12 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class RateLimiterApplication {
 
 	public static void main(String[] args) {
+
+		SpringApplication.run(RateLimiterApplication.class, args);
+	}
+
+	public static void main12(String[] args) {
+
 		SpringApplication.run(RateLimiterApplication.class, args);
 	}
 
