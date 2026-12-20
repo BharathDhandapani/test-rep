@@ -1,0 +1,14 @@
+server:
+  port: 8082
+spring:
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: routes1
+              uri: http://localhost:8090/api/*
+              predicates:
+                - Path= /api/test/*
+
+
